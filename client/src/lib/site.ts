@@ -1,11 +1,14 @@
 /** Shared site facts. Visible copy lives in the pages; this file is addresses, SEO, and links. */
 
 export const SITE_URL = "https://www.steady-books.com";
-export const CONTACT_EMAIL = "faizan@steady-books.com";
+export const CONTACT_EMAIL = "team@steady-books.com";
 export const CALENDLY_URL = "https://calendly.com/faizan-steady-books/30min";
 /** GoatCounter site code. VITE_GOATCOUNTER_CODE overrides this when set. */
 export const GOATCOUNTER_CODE = "steadybooks";
-/** Web3Forms access key. Public by design. VITE_WEB3FORMS_KEY overrides it when set. */
+/**
+ * Web3Forms access key. Public by design. VITE_WEB3FORMS_KEY overrides it when set.
+ * TODO: Replace this key with one issued for team@steady-books.com.
+ */
 export const WEB3FORMS_ACCESS_KEY = "1008c8da-6ae6-4058-ab27-139c89aeec6a";
 
 export const HOME_TITLE =
@@ -48,7 +51,7 @@ export const ROUTE_SEO: RouteSeo[] = [
     path: "/contact",
     title: "Contact SteadyBooks | Remote Bookkeeping",
     description:
-      "Email faizan@steady-books.com or book a free 30-minute consult.",
+      "Email team@steady-books.com or book a free 30-minute consult.",
   },
   {
     path: "/privacy",
