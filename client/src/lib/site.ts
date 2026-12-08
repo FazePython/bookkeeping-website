@@ -2,6 +2,8 @@
 
 export const SITE_URL = "https://www.steady-books.com";
 export const CONTACT_EMAIL = "team@steady-books.com";
+export const CONTACT_PHONE = "773-517-0631";
+export const CONTACT_PHONE_TEL = "tel:+17735170631";
 export const CALENDLY_URL = "https://calendly.com/faizan-steady-books/30min";
 /** GoatCounter site code. VITE_GOATCOUNTER_CODE overrides this when set. */
 export const GOATCOUNTER_CODE = "steadybooks";
@@ -88,6 +90,7 @@ export const LOCAL_BUSINESS_JSON_LD = {
   name: "SteadyBooks",
   url: `${SITE_URL}/`,
   email: CONTACT_EMAIL,
+  telephone: "+1-773-517-0631",
   image: `${SITE_URL}/og-image-v2.png`,
   logo: `${SITE_URL}/favicon.svg`,
   description: HOME_DESCRIPTION,
