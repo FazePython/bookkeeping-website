@@ -103,12 +103,6 @@ export default function Home() {
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div>
-              <a
-                href="#pricing"
-                className="inline-block font-body text-sm font-semibold text-navy underline decoration-gold underline-offset-4 mb-5 hover:text-navy-dark"
-              >
-                Founding clients: 15% off your first 6 months
-              </a>
               <p className="inline-flex items-center gap-2 bg-sage-pale text-sage font-body text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-sage inline-block" />
                 QuickBooks Certified ProAdvisor
@@ -348,26 +342,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 lg:py-28 bg-sage-pale">
-        <div className="container max-w-3xl">
-          <h2 className="font-display font-bold text-3xl sm:text-4xl text-navy leading-tight mb-4">
-            Be one of my first clients
-          </h2>
-          <p className="font-body text-base text-navy/75 leading-relaxed mb-6">
-            SteadyBooks is brand new, which means every early client gets my full attention. As a thank-you for trusting me early, founding clients get <strong>15% off monthly fees for their first 6 months.</strong>
-          </p>
-          <ul className="space-y-2 font-body text-sm text-navy/80 mb-8">
-            <li>Starter: <strong>$165.75/month</strong> (regularly $195)</li>
-            <li>Growth: <strong>$276.25/month</strong> (regularly $325)</li>
-            <li>Plus: <strong>$442/month</strong> (regularly $520)</li>
-          </ul>
-          <ConsultLink className={primaryCta}>
-            Claim a founding-client spot
-            <ArrowRight className="w-4 h-4" />
-          </ConsultLink>
-        </div>
-      </section>
-
       <section id="about" className="py-20 lg:py-28 bg-warm-white">
         <div className="container max-w-3xl">
           <span className="section-rule" />
@@ -381,7 +355,7 @@ export default function Home() {
             <li>QuickBooks Certified ProAdvisor.</li>
           </ul>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-4">
-            I'm a QuickBooks Certified ProAdvisor, and I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
+            I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
           </p>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-4">
             I started SteadyBooks because small business owners pour everything into their work, and too many of them lose sleep over their books. I want to use what I know about numbers to give them clarity, confidence, and a lot less stress, so they can get back to doing what they love.

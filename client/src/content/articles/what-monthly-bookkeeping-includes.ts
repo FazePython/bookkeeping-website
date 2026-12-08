@@ -102,16 +102,6 @@ Some work sits outside a monthly plan:
 
 Ask on the consult which apply. None of them change the core monthly work above.
 
-## Founding-client pricing
-
-SteadyBooks is still early, so founding clients get **15% off** any monthly plan for their first 6 months:
-
-- Starter: **$165.75/month** (regularly $195)
-- Growth: **$276.25/month** (regularly $325)
-- Plus: **$442/month** (regularly $520)
-
-After those 6 months, the regular plan rate applies.
-
 ## Common questions
 
 **Does monthly bookkeeping include tax filing?**
