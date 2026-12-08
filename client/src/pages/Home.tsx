@@ -358,7 +358,7 @@ export default function Home() {
             I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
           </p>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-4">
-            I started SteadyBooks because small business owners pour everything into their work, and too many of them lose sleep over their books. I want to use what I know about numbers to give them clarity, confidence, and a lot less stress, so they can get back to doing what they love.
+            Small business owners pour everything into their work, and too many of them lose sleep over their books. I want to use what I know about numbers to give them clarity, confidence, and a lot less stress, so they can get back to doing what they love.
           </p>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-8">
             SteadyBooks is 100% remote, serving clients across the US, including freelancers, new LLCs, and small businesses. When you work with me, you work with me directly.
