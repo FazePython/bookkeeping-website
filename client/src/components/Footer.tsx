@@ -1,7 +1,7 @@
 import { Link } from "wouter";
-import { BookOpen, Mail } from "lucide-react";
+import { BookOpen, Mail, Phone } from "lucide-react";
 import ConsultLink from "@/components/ConsultLink";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_TEL } from "@/lib/site";
 
 const pageLinks = [
   { label: "Home", href: "/" },
@@ -40,6 +40,14 @@ export default function Footer() {
               >
                 <Mail className="w-4 h-4 text-gold-light" />
                 {CONTACT_EMAIL}
+              </a>
+              <a
+                href={CONTACT_PHONE_TEL}
+                aria-label={`Call SteadyBooks at ${CONTACT_PHONE}`}
+                className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors"
+              >
+                <Phone className="w-4 h-4 text-gold-light" />
+                {CONTACT_PHONE}
               </a>
             </div>
           </div>

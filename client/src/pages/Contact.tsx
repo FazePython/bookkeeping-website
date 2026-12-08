@@ -1,10 +1,10 @@
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import ContactForm from "@/components/ContactForm";
 import ConsultLink from "@/components/ConsultLink";
-import { CONTACT_EMAIL, ROUTE_SEO } from "@/lib/site";
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_TEL, ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/contact")!;
 
@@ -36,6 +36,17 @@ export default function Contact() {
                   <p className="font-body text-xs text-navy/50 mb-0.5">Email</p>
                   <p className="font-body text-sm font-medium text-navy group-hover:text-sage">
                     {CONTACT_EMAIL}
+                  </p>
+                </div>
+              </a>
+              <a href={CONTACT_PHONE_TEL} aria-label={`Call SteadyBooks at ${CONTACT_PHONE}`} className="flex items-start gap-3 group">
+                <div className="w-10 h-10 rounded-xl bg-sage-pale flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4 text-sage" />
+                </div>
+                <div>
+                  <p className="font-body text-xs text-navy/50 mb-0.5">Phone</p>
+                  <p className="font-body text-sm font-medium text-navy group-hover:text-sage">
+                    {CONTACT_PHONE}
                   </p>
                 </div>
               </a>

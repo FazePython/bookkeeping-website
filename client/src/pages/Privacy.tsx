@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
-import { CONTACT_EMAIL, ROUTE_SEO } from "@/lib/site";
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_TEL, ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/privacy")!;
 
@@ -69,6 +69,10 @@ export default function Privacy() {
               <p>
                 <a className="underline text-navy" href={`mailto:${CONTACT_EMAIL}`}>
                   {CONTACT_EMAIL}
+                </a>
+                {" · "}
+                <a className="underline text-navy" href={CONTACT_PHONE_TEL} aria-label={`Call SteadyBooks at ${CONTACT_PHONE}`}>
+                  {CONTACT_PHONE}
                 </a>
               </p>
             </section>

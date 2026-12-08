@@ -91,6 +91,7 @@ export function articleJsonLd(article: Article) {
       "@type": "Organization",
       name: "SteadyBooks",
       url: `${SITE_URL}/`,
+      telephone: "+1-773-517-0631",
     },
     mainEntityOfPage: canonicalUrl(articlePath(article.slug)),
     image: `${SITE_URL}/og-image-v2.png`,

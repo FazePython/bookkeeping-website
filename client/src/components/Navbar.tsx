@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "wouter";
 import { BookOpen, Menu, X } from "lucide-react";
 import ConsultLink from "@/components/ConsultLink";
+import { CONTACT_PHONE, CONTACT_PHONE_TEL } from "@/lib/site";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -83,14 +84,23 @@ export default function Navbar() {
             })}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/contact/"
-              className="font-body text-sm font-medium text-navy/70 hover:text-navy transition-colors"
+          <div className="flex items-center gap-2 sm:gap-3">
+            <a
+              href={CONTACT_PHONE_TEL}
+              aria-label={`Call SteadyBooks at ${CONTACT_PHONE}`}
+              className="font-body text-xs sm:text-sm font-medium text-navy whitespace-nowrap hover:text-navy-dark transition-colors"
             >
-              Get in Touch
-            </Link>
-            <ConsultLink className={ctaClass}>Book a Free Consultation</ConsultLink>
+              {CONTACT_PHONE}
+            </a>
+            <div className="hidden lg:flex items-center gap-3">
+              <Link
+                href="/contact/"
+                className="font-body text-sm font-medium text-navy/70 hover:text-navy transition-colors"
+              >
+                Get in Touch
+              </Link>
+              <ConsultLink className={ctaClass}>Book a Free Consultation</ConsultLink>
+            </div>
           </div>
 
           <button
