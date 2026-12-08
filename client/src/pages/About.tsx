@@ -35,7 +35,7 @@ export default function About() {
             <li>QuickBooks Certified ProAdvisor.</li>
           </ul>
           <p className="font-body text-lg text-navy/75 leading-relaxed mb-5">
-            I'm a QuickBooks Certified ProAdvisor, and I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
+            I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
           </p>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-5">
             I started SteadyBooks because small business owners pour everything into their work, and too many of them lose sleep over their books. I want to use what I know about numbers to give them clarity, confidence, and a lot less stress, so they can get back to doing what they love.
