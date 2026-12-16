@@ -18,22 +18,13 @@ export default function About() {
       <section className="pt-32 pb-16 bg-stone">
         <div className="container max-w-3xl">
           <span className="section-rule" />
-          <p className="font-body text-sm font-semibold text-sage mb-4">
-            QuickBooks Certified ProAdvisor
-          </p>
           <h1 className="font-display font-bold text-4xl sm:text-5xl text-navy leading-tight">
-            Hi, I'm Faizan Qureshi.
+            Hi,
           </h1>
         </div>
       </section>
       <section id="about" className="py-16 lg:py-24">
         <div className="container max-w-3xl">
-          <ul className="mb-6 space-y-2 font-body text-base text-navy/85 leading-relaxed">
-            <li>Faizan Qureshi, Owner.</li>
-            <li>Bachelor's degree in accounting.</li>
-            <li>4+ years of hands-on bookkeeping and finance experience.</li>
-            <li>QuickBooks Certified ProAdvisor.</li>
-          </ul>
           <p className="font-body text-lg text-navy/75 leading-relaxed mb-5">
             I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
           </p>
