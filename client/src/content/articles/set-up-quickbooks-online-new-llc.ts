@@ -130,6 +130,6 @@ After setup, a steady monthly routine keeps your books clean: categorize transac
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting, 4+ years of hands-on bookkeeping and finance experience, QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote and serves clients across the US. If you'd rather have it set up for you, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote and serves clients across the US. If you'd rather have it set up for you, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };

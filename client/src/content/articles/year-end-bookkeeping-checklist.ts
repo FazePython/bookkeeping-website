@@ -126,6 +126,6 @@ If you'd rather hand it off, SteadyBooks offers [Tax-Ready by Feb 15](/tax-ready
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting. 4+ years of hands-on bookkeeping and finance experience. QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote, serving clients across the US. If you'd like a second set of eyes on your year-end books, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote, serving clients across the US. If you'd like a second set of eyes on your year-end books, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };

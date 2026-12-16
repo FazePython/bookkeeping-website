@@ -99,6 +99,6 @@ If you'd rather hand this off, monthly plans are $195, $325 or $520.
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting. 4+ years of hands-on bookkeeping and finance experience. QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote, serving clients across the US. If you'd like a second set of eyes on accounts that will not reconcile, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote, serving clients across the US. If you'd like a second set of eyes on accounts that will not reconcile, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };

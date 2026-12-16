@@ -117,6 +117,6 @@ If you pay contractors yourself, or want to know what the forms you receive mean
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting, 4+ years of hands-on bookkeeping and finance experience, QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote and serves clients across the US. If you'd rather hand this off, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote and serves clients across the US. If you'd rather hand this off, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };
