@@ -125,6 +125,6 @@ Monthly bookkeeping should feel predictable: same work every month, clear report
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting. 4+ years of hands-on bookkeeping and finance experience. QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote, serving clients across the US. If you'd like help picking a plan or a second set of eyes on your books, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote, serving clients across the US. If you'd like help picking a plan or a second set of eyes on your books, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };

@@ -104,6 +104,6 @@ SteadyBooks offers monthly bookkeeping plans at $195, $325 and $520 a month, and
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting. 4+ years of hands-on bookkeeping and finance experience. QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote, serving clients across the US. If your business and personal money are tangled up, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min).
+SteadyBooks is 100% remote, serving clients across the US. If your business and personal money are tangled up, [book a free 30-minute consult](https://calendly.com/steadybooks/30min).
 `,
 };

@@ -110,6 +110,6 @@ Either way, a bookkeeper is not a tax preparer. Bookkeeping keeps records organi
 **About the author**
 Written by Faizan Qureshi, owner of SteadyBooks. Bachelor's degree in accounting, 4+ years of hands-on bookkeeping and finance experience, QuickBooks Certified ProAdvisor.
 
-SteadyBooks is 100% remote and serves clients across the US. If you're weighing your options, [book a free 30-minute consult](https://calendly.com/faizan-steady-books/30min) and talk it through.
+SteadyBooks is 100% remote and serves clients across the US. If you're weighing your options, [book a free 30-minute consult](https://calendly.com/steadybooks/30min) and talk it through.
 `,
 };
