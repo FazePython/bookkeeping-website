@@ -9,12 +9,16 @@ const transactions = [
   { date: "Mar 12", name: "Memory cards and a lens cloth", account: "Card", amount: -163.5, category: "Supplies" },
   { date: "Mar 18", name: "Jordan Lee, photo editing", account: "Checking", amount: -640, category: "Contractors" },
   { date: "Mar 22", name: "Business internet", account: "Card", amount: -79, category: "Utilities" },
+  { date: "Mar 25", name: "Payroll transfer", account: "Checking", amount: -1860, category: "Payroll, lump sum" },
+  { date: "Mar 27", name: "Annual business insurance", account: "Card", amount: -1200, category: "Insurance, full year" },
+  { date: "Mar 28", name: "Transfer to the owner", account: "Checking", amount: -500, category: "Expense, to review" },
 ] as const;
 
 const steps = [
   { id: "collect", label: "Collect", detail: "Bank and card activity lands in one list." },
   { id: "categorize", label: "Categorize", detail: "Each line gets a bookkeeping category." },
   { id: "reconcile", label: "Reconcile", detail: "Statement balance and books balance match." },
+  { id: "adjust", label: "Adjust & Close", detail: "Three closing entries make this month's profit accurate." },
   { id: "report", label: "Report", detail: "The month closes with a short summary." },
 ] as const;
 
@@ -104,7 +108,7 @@ export default function MonthEndDemo() {
                     aria-controls={panelId}
                     tabIndex={selected ? 0 : -1}
                     onClick={() => goTo(index)}
-                    className={`font-body text-sm font-semibold rounded-lg px-3 py-2 transition-colors ${
+                    className={`font-body text-xs sm:text-sm font-semibold whitespace-nowrap rounded-lg px-2.5 sm:px-3 py-2 transition-colors ${
                       selected ? "bg-navy text-white" : "bg-stone text-navy hover:bg-sage-pale"
                     }`}
                   >
@@ -173,28 +177,48 @@ export default function MonthEndDemo() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <ReconcileCard
                   title="Business checking"
-                  statement={8410}
-                  books={8410}
-                  note="Opening $1,850.00, plus $7,200.00 in deposits, minus the $640.00 contractor payment."
+                  statement={6050}
+                  books={6050}
+                  note="Opening $1,850.00, plus $7,200.00 in deposits, minus the $640.00 contractor payment, the $1,860.00 payroll transfer, and the $500.00 owner transfer."
                 />
                 <ReconcileCard
                   title="Business card"
-                  statement={291.5}
-                  books={291.5}
-                  note="Opening $0.00. Software, supplies, and internet posted at $291.50."
+                  statement={1491.5}
+                  books={1491.5}
+                  note="Opening $0.00. Software, supplies, internet, and the $1,200.00 annual insurance bill posted at $1,491.50."
                 />
               </div>
             )}
 
             {step === 3 && (
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                <AdjustCard
+                  title="Payroll entry"
+                  body="The $1,860.00 payroll transfer is split into gross wages of $1,700.00 and employer payroll taxes of $160.00. The total stays $1,860.00, so this split does not change profit."
+                />
+                <AdjustCard
+                  title="Prepaid"
+                  body="The $1,200.00 annual insurance bill is one card charge. This month keeps $100.00. The other $1,100.00 is prepaid for the rest of the year, so this month's expenses fall by $1,100.00."
+                />
+                <AdjustCard
+                  title="Journal entry"
+                  body="The $500.00 transfer to the owner was first tagged as an expense. It is reclassified as an owner draw. It leaves expenses, profit rises by $500.00, and cash does not change."
+                />
+                <p className="lg:col-span-3 font-body text-sm text-navy/75 leading-relaxed bg-sage-pale rounded-xl px-4 py-3">
+                  After these entries, March expenses are $2,891.50 and net profit is $4,308.50. Cash stays $6,050.00, the reconciled checking balance.
+                </p>
+              </div>
+            )}
+
+            {step === 4 && (
               <div className="border border-stone-dark rounded-xl p-5 sm:p-6 bg-warm-white">
                 <p className="font-body text-xs font-semibold tracking-wide uppercase text-sage mb-1">March summary</p>
                 <h3 className="font-display font-semibold text-2xl text-navy mb-5">Harbor Studio</h3>
                 <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   <SummaryItem label="Revenue" value={usd(7200)} />
-                  <SummaryItem label="Expenses" value={usd(931.5)} />
-                  <SummaryItem label="Net Profit" value={usd(6268.5)} />
-                  <SummaryItem label="Cash" value={usd(8410)} />
+                  <SummaryItem label="Expenses" value={usd(2891.5)} />
+                  <SummaryItem label="Net Profit" value={usd(4308.5)} />
+                  <SummaryItem label="Cash" value={usd(6050)} />
                 </dl>
               </div>
             )}
@@ -238,6 +262,15 @@ function ReconcileCard({
         Reconciled
       </p>
       <p className="mt-3 font-body text-xs text-navy/60 leading-relaxed">{note}</p>
+    </article>
+  );
+}
+
+function AdjustCard({ title, body }: { title: string; body: string }) {
+  return (
+    <article className="border border-stone-dark rounded-xl p-5 bg-warm-white">
+      <h3 className="font-display font-semibold text-xl text-navy mb-2">{title}</h3>
+      <p className="font-body text-sm text-navy/75 leading-relaxed">{body}</p>
     </article>
   );
 }
