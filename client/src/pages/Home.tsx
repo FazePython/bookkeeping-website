@@ -13,6 +13,10 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import Seo from "@/components/Seo";
 import ConsultLink from "@/components/ConsultLink";
+import MonthEndDemo from "@/components/MonthEndDemo";
+import SampleMonthlyReport from "@/components/SampleMonthlyReport";
+import CredentialBadges from "@/components/CredentialBadges";
+import { ProcessSteps, ToolsStrip, WhoIHelp } from "@/components/HomeStorySections";
 import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
 
 const HERO_IMG = "/images/hero-workspace.svg";
@@ -146,6 +150,13 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <MonthEndDemo />
+      <ProcessSteps />
+      <WhoIHelp />
+      <ToolsStrip />
+      <SampleMonthlyReport />
+      <CredentialBadges />
 
       <section id="services" className="py-20 lg:py-28 bg-stone scroll-mt-24">
         <div className="container">
