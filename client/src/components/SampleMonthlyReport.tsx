@@ -4,8 +4,8 @@ function usd(amount: number) {
 
 const lines = [
   { label: "Revenue", value: usd(7200) },
-  { label: "Expenses", value: usd(2891.5) },
-  { label: "Profit", value: usd(4308.5) },
+  { label: "Expenses", value: usd(2991.5) },
+  { label: "Profit", value: usd(4208.5) },
   { label: "Cash", value: usd(6050) },
 ];
 
@@ -31,7 +31,7 @@ export default function SampleMonthlyReport() {
             <p className="font-body text-xs font-semibold tracking-wide uppercase text-sage">Monthly bookkeeping report</p>
             <h3 className="font-display font-semibold text-2xl text-navy mt-1">Harbor Studio</h3>
             <p className="font-body text-sm text-navy/60 mb-6">
-              March · example month. Profit uses the $100.00 insurance share and leaves the $500.00 owner draw out of expenses.
+              March · example month. Profit uses the $100.00 insurance share, adds $100.00 for the camera kit, and leaves the $500.00 owner draw out of expenses.
             </p>
             <dl className="grid grid-cols-2 gap-3 mb-6">
               {lines.map((line) => (
