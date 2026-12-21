@@ -18,7 +18,7 @@ const steps = [
   { id: "collect", label: "Collect", detail: "Bank and card activity lands in one list." },
   { id: "categorize", label: "Categorize", detail: "Each line gets a bookkeeping category." },
   { id: "reconcile", label: "Reconcile", detail: "Statement balance and books balance match." },
-  { id: "adjust", label: "Adjust & Close", detail: "Three closing entries make this month's profit accurate." },
+  { id: "adjust", label: "Adjust & Close", detail: "Four closing entries make this month's profit accurate." },
   { id: "report", label: "Report", detail: "The month closes with a short summary." },
 ] as const;
 
@@ -191,7 +191,7 @@ export default function MonthEndDemo() {
             )}
 
             {step === 3 && (
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 <AdjustCard
                   title="Payroll entry"
                   body="The $1,860.00 payroll transfer is split into gross wages of $1,700.00 and employer payroll taxes of $160.00. The total stays $1,860.00, so this split does not change profit."
@@ -204,8 +204,12 @@ export default function MonthEndDemo() {
                   title="Journal entry"
                   body="The $500.00 transfer to the owner was first tagged as an expense. It is reclassified as an owner draw. It leaves expenses, profit rises by $500.00, and cash does not change."
                 />
-                <p className="lg:col-span-3 font-body text-sm text-navy/75 leading-relaxed bg-sage-pale rounded-xl px-4 py-3">
-                  After these entries, March expenses are $2,891.50 and net profit is $4,308.50. Cash stays $6,050.00, the reconciled checking balance.
+                <AdjustCard
+                  title="Depreciation & amortization"
+                  body="Record this month's book entry for the $3,600.00 camera kit: $100.00 a month on a 3-year schedule, plus any amortized licenses. Expenses rise by $100.00 and cash does not change. Fixed assets stay organized, and the books stay tax-preparer-ready."
+                />
+                <p className="lg:col-span-2 font-body text-sm text-navy/75 leading-relaxed bg-sage-pale rounded-xl px-4 py-3">
+                  After these entries, March expenses are $2,991.50 and net profit is $4,208.50. Cash stays $6,050.00, the reconciled checking balance.
                 </p>
               </div>
             )}
@@ -216,8 +220,8 @@ export default function MonthEndDemo() {
                 <h3 className="font-display font-semibold text-2xl text-navy mb-5">Harbor Studio</h3>
                 <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   <SummaryItem label="Revenue" value={usd(7200)} />
-                  <SummaryItem label="Expenses" value={usd(2891.5)} />
-                  <SummaryItem label="Net Profit" value={usd(4308.5)} />
+                  <SummaryItem label="Expenses" value={usd(2991.5)} />
+                  <SummaryItem label="Net Profit" value={usd(4208.5)} />
                   <SummaryItem label="Cash" value={usd(6050)} />
                 </dl>
               </div>
