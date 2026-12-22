@@ -32,7 +32,7 @@ export default function About() {
             Small business owners pour everything into their work, and too many of them lose sleep over their books. I want to use what I know about numbers to give them clarity, confidence, and a lot less stress, so they can get back to doing what they love.
           </p>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-8">
-            SteadyBooks is 100% remote, serving clients across the US, including freelancers, new LLCs, and small businesses. When you work with me, you work with me directly.
+            SteadyBooks is based in Dallas, Texas and 100% remote, serving clients across the US, including freelancers, new LLCs, and small businesses. When you work with me, you work with me directly.
           </p>
           <ConsultLink className={cta}>
             Book a free consult with me

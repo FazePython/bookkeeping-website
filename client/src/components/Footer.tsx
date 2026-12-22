@@ -33,6 +33,9 @@ export default function Footer() {
             <p className="font-body text-sm text-white/70 leading-relaxed">
               SteadyBooks, bookkeeping for freelancers and small businesses
             </p>
+            <p className="mt-2 font-body text-sm text-white/70 leading-relaxed">
+              Based in Dallas, TX — 100% remote, serving clients across the US.
+            </p>
             <div className="mt-5 flex flex-col gap-2.5">
               <a
                 href={`mailto:${CONTACT_EMAIL}`}

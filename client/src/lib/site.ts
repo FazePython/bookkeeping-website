@@ -14,7 +14,7 @@ export const HOME_TITLE =
   "SteadyBooks | QuickBooks Certified ProAdvisor | 100% Remote, Serving Clients Across the US";
 
 export const HOME_DESCRIPTION =
-  "100% remote, serving clients across the US. Bookkeeping for freelancers, new LLCs, and small businesses. Catch-up, cleanup, and monthly books. Get tax-ready by Feb 15. Free consult.";
+  "Based in Dallas, TX. 100% remote, serving clients across the US. Bookkeeping for freelancers, new LLCs, and small businesses. Catch-up, cleanup, and monthly books. Get tax-ready by Feb 15. Free consult.";
 
 export type RouteSeo = {
   path: string;
@@ -32,7 +32,7 @@ export const ROUTE_SEO: RouteSeo[] = [
     path: "/about",
     title: "About Faizan Qureshi | SteadyBooks",
     description:
-      "Faizan Qureshi is a QuickBooks Certified ProAdvisor. He started SteadyBooks in October 2026. SteadyBooks is 100% remote, serving clients across the US.",
+      "Faizan Qureshi is a QuickBooks Certified ProAdvisor. He started SteadyBooks in October 2026. SteadyBooks is based in Dallas, Texas and 100% remote, serving clients across the US.",
   },
   {
     path: "/services",
@@ -95,4 +95,10 @@ export const LOCAL_BUSINESS_JSON_LD = {
   logo: `${SITE_URL}/favicon.svg`,
   description: HOME_DESCRIPTION,
   areaServed: "United States",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Dallas",
+    addressRegion: "TX",
+    addressCountry: "US",
+  },
 };
