@@ -80,7 +80,7 @@ export default function MonthEndDemo() {
           A month, from raw lines to a closed report
         </h2>
         <p className="font-body text-base text-navy/70 leading-relaxed max-w-2xl mb-4">
-          Follow one example month for a solo photo business. SteadyBooks is 100% remote, serving clients across the US. This walk-through is bookkeeping only.
+          Follow one example month for a solo photo business. Based in Dallas, TX — 100% remote, serving clients across the US. This walk-through is bookkeeping only.
         </p>
         <p className="inline-flex font-body text-sm font-semibold text-navy bg-white border border-stone-dark rounded-full px-4 py-2 mb-8">
           Example business. Figures are illustrative.

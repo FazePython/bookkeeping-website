@@ -22,6 +22,9 @@ export default function Contact() {
           <p className="font-body text-lg text-navy/70 leading-relaxed">
             It's a free 30-minute consult with no pressure and no jargon.
           </p>
+          <p className="mt-3 font-body text-base text-navy/70 leading-relaxed">
+            Based in Dallas, TX — 100% remote, serving clients across the US.
+          </p>
         </div>
       </section>
       <section className="py-16 lg:py-24">
