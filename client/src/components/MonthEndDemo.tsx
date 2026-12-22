@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
+import { Check } from "lucide-react";
 
 const STEP_MS = 4200;
 
@@ -86,15 +87,46 @@ export default function MonthEndDemo() {
         </p>
 
         <div className="bg-white border border-stone-dark rounded-2xl shadow-sm p-4 sm:p-6 lg:p-8">
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between mb-6">
+          <div className="mb-6">
+            <div className="mb-3 flex gap-2 md:justify-end">
+              <button
+                type="button"
+                onClick={() => setPaused((value) => !value)}
+                disabled={reduced}
+                aria-pressed={paused || reduced}
+                aria-label={reduced ? "Auto-play is off because reduced motion is on" : paused ? "Play month-end steps" : "Pause month-end steps"}
+                className="min-h-[44px] flex-1 md:flex-none font-body text-sm font-semibold border-2 border-navy text-navy rounded-xl px-5 hover:bg-stone focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 disabled:opacity-50 disabled:hover:bg-transparent"
+              >
+                {reduced ? "Paused" : paused ? "Play" : "Pause"}
+              </button>
+              <button
+                type="button"
+                onClick={() => goTo(0)}
+                aria-label="Replay month-end steps from the start"
+                className="min-h-[44px] flex-1 md:flex-none font-body text-sm font-semibold bg-sage text-white rounded-xl px-5 hover:bg-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2"
+              >
+                Replay
+              </button>
+            </div>
             <div
               role="tablist"
               aria-label="Month-end steps"
-              className="flex flex-wrap gap-2"
+              className="grid grid-cols-2 gap-2 md:grid-cols-5 md:gap-2.5"
               onKeyDown={onTabsKeyDown}
             >
               {steps.map((item, index) => {
                 const selected = index === step;
+                const completed = index < step;
+                const stateClass = selected
+                  ? "bg-navy text-white shadow-md ring-2 ring-navy/25"
+                  : completed
+                    ? "bg-white text-navy border-2 border-sage hover:bg-sage-pale"
+                    : "bg-white text-navy border border-stone-dark hover:border-navy/40 hover:bg-stone";
+                const badgeClass = selected
+                  ? "bg-white text-navy"
+                  : completed
+                    ? "bg-sage text-white"
+                    : "bg-stone text-navy";
                 return (
                   <button
                     key={item.id}
@@ -106,36 +138,20 @@ export default function MonthEndDemo() {
                     id={`${baseId}-tab-${item.id}`}
                     aria-selected={selected}
                     aria-controls={panelId}
+                    aria-label={`${index + 1}. ${item.label}`}
                     tabIndex={selected ? 0 : -1}
                     onClick={() => goTo(index)}
-                    className={`font-body text-xs sm:text-sm font-semibold whitespace-nowrap rounded-lg px-2.5 sm:px-3 py-2 transition-colors ${
-                      selected ? "bg-navy text-white" : "bg-stone text-navy hover:bg-sage-pale"
+                    className={`min-h-[44px] w-full inline-flex items-center gap-2 rounded-xl px-3 py-2.5 text-left font-body text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 ${stateClass} ${
+                      index === steps.length - 1 ? "col-span-2 md:col-span-1" : ""
                     }`}
                   >
-                    {index + 1}. {item.label}
+                    <span className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold ${badgeClass}`}>
+                      {completed ? <Check className="h-4 w-4" aria-hidden="true" /> : index + 1}
+                    </span>
+                    <span className="leading-tight">{item.label}</span>
                   </button>
                 );
               })}
-            </div>
-            <div className="flex gap-2">
-              <button
-                type="button"
-                onClick={() => setPaused((value) => !value)}
-                disabled={reduced}
-                aria-pressed={paused || reduced}
-                aria-label={reduced ? "Auto-play is off because reduced motion is on" : paused ? "Play month-end steps" : "Pause month-end steps"}
-                className="font-body text-sm font-semibold border-2 border-navy text-navy rounded-lg px-4 py-2 hover:bg-stone disabled:opacity-50 disabled:hover:bg-transparent"
-              >
-                {reduced ? "Paused" : paused ? "Play" : "Pause"}
-              </button>
-              <button
-                type="button"
-                onClick={() => goTo(0)}
-                aria-label="Replay month-end steps from the start"
-                className="font-body text-sm font-semibold bg-sage text-white rounded-lg px-4 py-2 hover:bg-navy"
-              >
-                Replay
-              </button>
             </div>
           </div>
 
