@@ -1,5 +1,7 @@
 import { useState } from "react";
-import { BarChart3, CreditCard, FileSpreadsheet, Landmark, MessageCircle, Truck } from "lucide-react";
+import { ArrowRight, BarChart3, CreditCard, FileSpreadsheet, Landmark, MessageCircle, Truck } from "lucide-react";
+
+const liveDemoUrl = "https://steadybooks-live.vercel.app/demo";
 
 type Screen = "home" | "binder" | "messages";
 
@@ -33,13 +35,26 @@ export default function PortalPreview() {
   return (
     <section className="py-16 lg:py-20 bg-warm-white" aria-labelledby="portal-preview-title">
       <div className="container">
-        <span className="section-rule" />
-        <h2 id="portal-preview-title" className="font-display font-bold text-3xl sm:text-4xl text-navy leading-tight mb-3">
-          A look inside the portal
-        </h2>
-        <p className="inline-flex font-body text-sm font-medium text-navy/60 bg-stone border border-stone-dark rounded-full px-4 py-2 mb-8">
-          Example preview. Figures are illustrative.
-        </p>
+        <div className="mb-8 flex flex-col gap-4 lg:mb-10 lg:flex-row lg:items-end lg:justify-between">
+          <div className="min-w-0">
+            <span className="section-rule" />
+            <h2 id="portal-preview-title" className="font-display font-bold text-3xl sm:text-4xl text-navy leading-tight mb-3">
+              A look inside the portal
+            </h2>
+            <p className="inline-flex font-body text-sm font-medium text-navy/60 bg-stone border border-stone-dark rounded-full px-4 py-2">
+              Example preview. Figures are illustrative.
+            </p>
+          </div>
+          <a
+            href={liveDemoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex w-full items-center justify-center gap-2 min-h-[44px] shrink-0 rounded-lg bg-[#2F5D46] px-7 py-3 font-body text-sm font-semibold text-white shadow-md transition-all hover:bg-[#264C39] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F5D46] focus-visible:ring-offset-2 lg:w-auto"
+          >
+            View live demo
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </a>
+        </div>
 
         <div className="lg:hidden mb-6 grid grid-cols-3 gap-2" role="tablist" aria-label="Portal screens">
           {screens.map((item) => {
