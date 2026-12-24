@@ -1,14 +1,27 @@
 import { useState } from "react";
-import { ArrowRight, BarChart3, CreditCard, FileSpreadsheet, Landmark, MessageCircle, Truck } from "lucide-react";
+import {
+  ArrowRight,
+  BarChart3,
+  BookOpen,
+  CreditCard,
+  FileSpreadsheet,
+  Home,
+  Landmark,
+  MessageCircle,
+  Receipt,
+  Star,
+  Truck,
+} from "lucide-react";
 
 const liveDemoUrl = "https://steadybooks-live.vercel.app/demo";
 
-type Screen = "home" | "binder" | "messages";
+type Screen = "home" | "binder" | "messages" | "year";
 
-const screens: { id: Screen; label: string }[] = [
-  { id: "home", label: "Home" },
-  { id: "binder", label: "Binder" },
-  { id: "messages", label: "Messages" },
+const screens: { id: Screen; label: string; icon: typeof Home; badge?: string }[] = [
+  { id: "home", label: "Home", icon: Home },
+  { id: "binder", label: "Binder", icon: BookOpen },
+  { id: "messages", label: "Messages", icon: MessageCircle, badge: "2" },
+  { id: "year", label: "Year", icon: Star },
 ];
 
 const binderItems = [
@@ -27,6 +40,15 @@ const months = [
   { label: "A", barClass: "h-[6px] bg-[#C9D8CE]/70" },
   { label: "M", barClass: "h-[6px] bg-[#C9D8CE]/70" },
   { label: "J", barClass: "h-[6px] bg-[#C9D8CE]/70" },
+];
+
+const yearTiles = [
+  { label: "Best month", value: "July", detail: "$66,726 in sales" },
+  { label: "Profit", value: "$138,315", detail: "24¢ of every $1, before money you took out" },
+  { label: "Top customer", value: "Maple Court HOA", detail: "$76,370 so far" },
+  { label: "Customers", value: "23", detail: "bought from you this year" },
+  { label: "Biggest seller", value: "Lawn Care", detail: "69% of your sales" },
+  { label: "Biggest cost", value: "Payroll", detail: "$248,311, 44% of sales" },
 ];
 
 export default function PortalPreview() {
@@ -56,7 +78,7 @@ export default function PortalPreview() {
           </a>
         </div>
 
-        <div className="lg:hidden mb-6 grid grid-cols-3 gap-2" role="tablist" aria-label="Portal screens">
+        <div className="lg:hidden mb-6 grid grid-cols-4 gap-1.5" role="tablist" aria-label="Portal screens">
           {screens.map((item) => {
             const selected = item.id === screen;
             return (
@@ -66,7 +88,7 @@ export default function PortalPreview() {
                 role="tab"
                 aria-selected={selected}
                 onClick={() => setScreen(item.id)}
-                className={`min-h-[44px] rounded-xl px-3 font-body text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 ${
+                className={`min-h-[44px] rounded-xl px-1.5 font-body text-[11px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 ${
                   selected ? "bg-[#2F5D46] text-white" : "bg-white text-navy border border-stone-dark"
                 }`}
               >
@@ -80,7 +102,7 @@ export default function PortalPreview() {
           <PhoneFrame screen={screen} onScreenChange={setScreen} interactive />
         </div>
 
-        <div className="hidden lg:grid lg:grid-cols-3 gap-6">
+        <div className="hidden lg:grid lg:grid-cols-2 lg:max-w-[720px] lg:mx-auto gap-x-10 gap-y-8">
           {screens.map((item) => (
             <div key={item.id} className="flex flex-col items-center gap-3">
               <PhoneFrame screen={item.id} />
@@ -102,24 +124,45 @@ function PhoneFrame({
   onScreenChange?: (screen: Screen) => void;
   interactive?: boolean;
 }) {
+  const yearScreen = screen === "year";
+
   return (
     <div className="w-full max-w-[300px] rounded-[2rem] border-[6px] border-navy bg-navy p-1.5 shadow-lg">
-      <div className="rounded-[1.45rem] bg-[#FAF9F6] overflow-hidden flex flex-col min-h-[560px]">
-        <div className="flex-1 px-3 pt-4 pb-3">
+      <div
+        className={`rounded-[1.45rem] overflow-hidden flex flex-col min-h-[640px] ${
+          yearScreen ? "bg-[#12271D]" : "bg-[#FAF9F6]"
+        }`}
+      >
+        <div className={`flex-1 ${yearScreen ? "px-0 pt-0 pb-0" : "px-3 pt-4 pb-3"}`}>
           {screen === "home" && <HomeScreen />}
           {screen === "binder" && <BinderScreen />}
           {screen === "messages" && <MessagesScreen />}
+          {screen === "year" && <YearScreen />}
         </div>
-        <div className="grid grid-cols-3 border-t border-stone-dark bg-white">
+        <div className={`grid grid-cols-4 border-t ${yearScreen ? "border-white/10 bg-[#14291E]" : "border-stone-dark bg-white"}`}>
           {screens.map((item) => {
             const active = item.id === screen;
-            const className = `min-h-[44px] font-body text-xs font-semibold ${
-              active ? "text-[#2F5D46]" : "text-navy/45"
+            const Icon = item.icon;
+            const className = `relative min-h-[48px] flex flex-col items-center justify-center gap-0.5 font-body text-[10px] font-semibold ${
+              active ? (yearScreen ? "text-[#C5D8CD]" : "text-[#2F5D46]") : yearScreen ? "text-white/40" : "text-navy/45"
             }`;
+            const content = (
+              <>
+                <span className="relative inline-flex">
+                  <Icon className="h-4 w-4" aria-hidden="true" />
+                  {item.badge && (
+                    <span className="absolute -right-2.5 -top-1.5 min-w-[14px] rounded-full bg-[#2F5D46] px-1 text-center font-body text-[9px] font-bold leading-[14px] text-white">
+                      {item.badge}
+                    </span>
+                  )}
+                </span>
+                {item.label}
+              </>
+            );
             if (!interactive) {
               return (
-                <div key={item.id} className={`${className} flex items-center justify-center`}>
-                  {item.label}
+                <div key={item.id} className={className}>
+                  {content}
                 </div>
               );
             }
@@ -131,7 +174,7 @@ function PhoneFrame({
                 className={className}
                 aria-pressed={active}
               >
-                {item.label}
+                {content}
               </button>
             );
           })}
@@ -233,25 +276,62 @@ function MessagesScreen() {
       </div>
       <div className="rounded-2xl bg-white border border-stone-dark px-3 py-2.5">
         <p className="font-body text-[11px] font-semibold text-[#2F5D46]">SteadyBooks · your bookkeeper</p>
-        <p className="font-body text-sm text-navy mt-1">Did you buy any new equipment this month?</p>
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          <span className="rounded-full border border-stone-dark px-2.5 py-1 font-body text-[11px] font-semibold text-navy">Yes</span>
-          <span className="rounded-full bg-[#2F5D46] px-2.5 py-1 font-body text-[11px] font-semibold text-white">No</span>
-          <span className="rounded-full border border-stone-dark px-2.5 py-1 font-body text-[11px] font-semibold text-navy">Not sure</span>
+        <p className="font-body text-sm text-navy mt-1 leading-snug">
+          $386.42 on Nov 12 (Hardware store, receipt needed). What was this for?
+        </p>
+        <div className="mt-2.5 inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-[#2F5D46]/10 px-2.5 py-1.5 font-body text-[11px] font-semibold text-[#2F5D46]">
+          <Receipt className="h-3.5 w-3.5" aria-hidden="true" />
+          Add the receipt
         </div>
-        <p className="mt-2 rounded-xl bg-[#FAF9F6] border border-stone-dark px-2.5 py-2 font-body text-[11px] text-navy/45">
-          Or type an answer
-        </p>
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          <span className="rounded-full border border-stone-dark px-2.5 py-1 font-body text-[11px] font-semibold text-navy">Business</span>
+          <span className="rounded-full border border-stone-dark px-2.5 py-1 font-body text-[11px] font-semibold text-navy">Personal</span>
+          <span className="rounded-full bg-[#2F5D46] px-2.5 py-1 font-body text-[11px] font-semibold text-white">Not sure</span>
+        </div>
+        <div className="mt-2 flex items-center gap-1.5">
+          <p className="flex-1 rounded-xl bg-[#FAF9F6] border border-stone-dark px-2.5 py-2 font-body text-[11px] text-navy/45">
+            Or type an answer
+          </p>
+          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#2F5D46] text-white">
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </span>
+        </div>
       </div>
       <div className="rounded-2xl bg-white border border-stone-dark px-3 py-2.5">
-        <p className="font-body text-sm text-navy">What was the $480 charge on 3/14?</p>
-        <p className="mt-2 inline-flex rounded-full bg-[#2F5D46]/10 px-2.5 py-1 font-body text-[11px] font-semibold text-[#2F5D46]">
-          Got it — we'll update your books.
+        <p className="font-body text-xs font-semibold text-navy">Send a receipt or document</p>
+        <p className="font-body text-[11px] text-navy/60 mt-1 leading-snug">
+          Photos and PDFs. Please leave out Social Security numbers and full account numbers.
         </p>
+        <div className="mt-2.5 inline-flex min-h-[36px] w-full items-center justify-center gap-1.5 rounded-lg bg-[#2F5D46] px-3 py-2 font-body text-[11px] font-semibold text-white">
+          <Receipt className="h-3.5 w-3.5" aria-hidden="true" />
+          Choose a photo or PDF
+        </div>
       </div>
-      <div className="rounded-2xl bg-white border border-stone-dark px-3 py-2.5">
-        <p className="font-body text-xs font-semibold text-navy">Ask your bookkeeper</p>
-        <p className="font-body text-[11px] text-navy/60 mt-1">Anything about your books. We'll email you when there's a reply.</p>
+    </div>
+  );
+}
+
+function YearScreen() {
+  return (
+    <div className="relative h-full min-h-[592px] overflow-hidden bg-[#12271D] px-3 pt-4 pb-3">
+      <span className="pointer-events-none absolute -right-8 -top-16 h-40 w-40 rounded-full border-2 border-[#C5D8CD]/30" aria-hidden="true" />
+      <span className="pointer-events-none absolute right-3 -top-5 h-24 w-24 rounded-full border border-[#C5D8CD]/20" aria-hidden="true" />
+      <p className="relative font-body text-[10px] font-semibold tracking-[0.16em] text-white/55">SAMPLE CLIENT</p>
+      <p className="relative mt-2 font-display text-[26px] leading-tight text-white">Your 2026, so far.</p>
+      <p className="relative mt-1 font-body text-xs text-white/55">January through November</p>
+      <div className="relative mt-3 rounded-2xl bg-[#C5D8CD] px-3 py-3 text-[#12271D]">
+        <p className="font-body text-[11px] font-semibold">You brought in</p>
+        <p className="mt-1 font-display text-[28px] font-bold leading-none">$566,805</p>
+        <p className="mt-1.5 font-body text-[11px] leading-snug">up 18% from the same months in 2025</p>
+      </div>
+      <div className="relative mt-2.5 grid grid-cols-2 gap-2">
+        {yearTiles.map((tile) => (
+          <div key={tile.label} className="rounded-2xl border border-white/10 bg-[#1D392A] px-2.5 py-2">
+            <p className="font-body text-[10px] font-semibold text-white/50">{tile.label}</p>
+            <p className="mt-0.5 font-body text-[13px] font-semibold leading-tight text-white">{tile.value}</p>
+            <p className="mt-0.5 font-body text-[10px] leading-snug text-white/60">{tile.detail}</p>
+          </div>
+        ))}
       </div>
     </div>
   );
