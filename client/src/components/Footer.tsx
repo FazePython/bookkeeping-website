@@ -12,6 +12,7 @@ const pageLinks = [
   { label: "Tax-Ready", href: "/tax-ready/" },
   { label: "1099s", href: "/1099/" },
   { label: "Articles", href: "/articles/" },
+  { label: "Client Portal", href: "/client-portal/" },
   { label: "Contact", href: "/contact/" },
   { label: "Privacy Policy", href: "/privacy/" },
 ];

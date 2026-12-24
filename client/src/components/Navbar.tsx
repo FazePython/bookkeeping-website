@@ -7,10 +7,8 @@ const navLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about/" },
   { label: "Services", href: "/services/" },
-  { label: "Tax-Ready", href: "/tax-ready/" },
   { label: "Pricing", href: "/#pricing" },
-  { label: "How It Works", href: "/how-it-works/" },
-  { label: "Articles", href: "/articles/" },
+  { label: "Client Portal", href: "/client-portal/" },
   { label: "Contact", href: "/contact/" },
 ];
 
@@ -84,12 +82,6 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/contact/"
-              className="font-body text-sm font-medium text-navy/70 hover:text-navy transition-colors"
-            >
-              Get in Touch
-            </Link>
             <ConsultLink className={ctaClass}>Book a Free Consultation</ConsultLink>
           </div>
 
