@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { BarChart3, CreditCard, FileSpreadsheet, Landmark, MessageCircle, Truck } from "lucide-react";
 
 type Screen = "home" | "binder" | "messages";
 
@@ -9,21 +10,21 @@ const screens: { id: Screen; label: string }[] = [
 ];
 
 const binderItems = [
-  { title: "Questions for you", detail: "2 quick questions", tone: "amber" },
-  { title: "Financial statements", detail: "Profit and loss, balance sheet, cash flow", tone: "sage" },
-  { title: "Bank accounts", detail: "2 accounts reconciled", tone: "sage" },
-  { title: "Credit cards", detail: "1 account reconciled", tone: "sage" },
-  { title: "Vehicles & depreciation", detail: "Monthly book schedule", tone: "sage" },
-  { title: "Loan schedules", detail: "Balances & payoff tracking", tone: "sage" },
+  { title: "Questions for you", detail: "2 quick questions", tone: "amber", icon: MessageCircle },
+  { title: "Financial statements", detail: "Profit and loss, balance sheet, cash flow", tone: "sage", icon: BarChart3 },
+  { title: "Bank accounts", detail: "2 accounts reconciled", tone: "sage", icon: Landmark },
+  { title: "Credit cards", detail: "1 account reconciled", tone: "sage", icon: CreditCard },
+  { title: "Vehicles & depreciation", detail: "Monthly book schedule", tone: "sage", icon: Truck },
+  { title: "Loan schedules", detail: "Balances & payoff tracking", tone: "sage", icon: FileSpreadsheet },
 ];
 
 const months = [
-  { label: "J", height: 42, active: false },
-  { label: "F", height: 58, active: false },
-  { label: "M", height: 78, active: true },
-  { label: "A", height: 28, active: false },
-  { label: "M", height: 22, active: false },
-  { label: "J", height: 18, active: false },
+  { label: "J", barClass: "h-[28px] bg-[#C9D8CE]" },
+  { label: "F", barClass: "h-[44px] bg-[#C9D8CE]" },
+  { label: "M", barClass: "h-[64px] bg-[#2F5D46]" },
+  { label: "A", barClass: "h-[6px] bg-[#C9D8CE]/70" },
+  { label: "M", barClass: "h-[6px] bg-[#C9D8CE]/70" },
+  { label: "J", barClass: "h-[6px] bg-[#C9D8CE]/70" },
 ];
 
 export default function PortalPreview() {
@@ -160,15 +161,16 @@ function HomeScreen() {
           </div>
         </div>
         <p className="font-body text-sm font-semibold text-navy mb-2">$7,200 in March</p>
-        <div className="flex items-end gap-1.5 h-20">
+        <div className="flex items-end gap-1.5 h-[72px]">
           {months.map((month, index) => (
-            <div key={`${month.label}-${index}`} className="flex-1 flex flex-col items-center gap-1">
-              <div
-                className={`w-full rounded-t-md ${month.active ? "bg-[#2F5D46]" : "bg-[#3B6E52]/35"}`}
-                style={{ height: `${month.height}%` }}
-              />
-              <span className="font-body text-[10px] text-navy/50">{month.label}</span>
-            </div>
+            <div key={`${month.label}-${index}`} className={`flex-1 rounded-t-md ${month.barClass}`} />
+          ))}
+        </div>
+        <div className="mt-1 flex gap-1.5">
+          {months.map((month, index) => (
+            <span key={`${month.label}-${index}`} className="flex-1 text-center font-body text-[10px] text-navy/50">
+              {month.label}
+            </span>
           ))}
         </div>
       </div>
@@ -185,9 +187,12 @@ function BinderScreen() {
         {binderItems.map((item) => (
           <li key={item.title} className="flex items-center gap-2.5 rounded-2xl bg-white border border-stone-dark px-2.5 py-2">
             <span
-              className={`h-8 w-8 shrink-0 rounded-xl ${item.tone === "amber" ? "bg-amber-100" : "bg-[#2F5D46]/10"}`}
-              aria-hidden="true"
-            />
+              className={`h-8 w-8 shrink-0 rounded-xl inline-flex items-center justify-center ${
+                item.tone === "amber" ? "bg-amber-100 text-amber-800" : "bg-[#2F5D46]/10 text-[#2F5D46]"
+              }`}
+            >
+              <item.icon className="h-4 w-4" aria-hidden="true" />
+            </span>
             <span className="min-w-0">
               <span className="block font-body text-xs font-semibold text-navy">{item.title}</span>
               <span className="block font-body text-[11px] text-navy/60">{item.detail}</span>
