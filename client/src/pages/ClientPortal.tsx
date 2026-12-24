@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import ConsultLink from "@/components/ConsultLink";
+import PortalPreview from "@/components/PortalPreview";
 import { ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/client-portal")!;
@@ -53,6 +54,8 @@ export default function ClientPortal() {
           </p>
         </div>
       </section>
+
+      <PortalPreview />
 
       <section className="py-16 lg:py-24">
         <div className="container">
