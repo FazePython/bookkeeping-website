@@ -48,9 +48,9 @@ export const ROUTE_SEO: RouteSeo[] = [
   },
   {
     path: "/client-portal",
-    title: "Client Portal (Coming Soon) | SteadyBooks",
+    title: "Client Portal | SteadyBooks",
     description:
-      "A coming-soon look at the SteadyBooks Client Portal: monthly cash and profit summaries, a binder, bookkeeper Q&A, document uploads, and a year-end snapshot.",
+      "Sign in to the SteadyBooks Client Portal for monthly cash and profit summaries, a binder, bookkeeper Q&A, document uploads, and a year-end snapshot.",
   },
   {
     path: "/contact",
