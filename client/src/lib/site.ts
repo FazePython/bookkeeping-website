@@ -47,6 +47,12 @@ export const ROUTE_SEO: RouteSeo[] = [
       "Book a free consult, then catch-up, cleanup, or a flat monthly plan. SteadyBooks provides bookkeeping only. Tax filing and tax advice are not included.",
   },
   {
+    path: "/client-portal",
+    title: "Client Portal (Coming Soon) | SteadyBooks",
+    description:
+      "A coming-soon look at the SteadyBooks Client Portal: monthly cash and profit summaries, a binder, bookkeeper Q&A, document uploads, and a year-end snapshot.",
+  },
+  {
     path: "/contact",
     title: "Contact SteadyBooks | Remote Bookkeeping",
     description:
