@@ -16,6 +16,7 @@ import ConsultLink from "@/components/ConsultLink";
 import MonthEndDemo from "@/components/MonthEndDemo";
 import SampleMonthlyReport from "@/components/SampleMonthlyReport";
 import CredentialBadges from "@/components/CredentialBadges";
+import AboutCredentials from "@/components/AboutCredentials";
 import { ProcessSteps, ToolsStrip, WhoIHelp } from "@/components/HomeStorySections";
 import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
 
@@ -368,6 +369,7 @@ export default function Home() {
           <p className="font-body text-base text-navy/75 leading-relaxed mb-8">
             SteadyBooks is based in Dallas, Texas and 100% remote, serving clients across the US, including freelancers, new LLCs, and small businesses. When you work with me, you work with me directly.
           </p>
+          <AboutCredentials />
           <ConsultLink className={primaryCta}>
             Book a free consult with me
             <ArrowRight className="w-4 h-4" />

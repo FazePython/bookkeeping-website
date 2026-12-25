@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import ConsultLink from "@/components/ConsultLink";
+import AboutCredentials from "@/components/AboutCredentials";
 import { ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/about")!;
@@ -34,6 +35,7 @@ export default function About() {
           <p className="font-body text-base text-navy/75 leading-relaxed mb-8">
             SteadyBooks is based in Dallas, Texas and 100% remote, serving clients across the US, including freelancers, new LLCs, and small businesses. When you work with me, you work with me directly.
           </p>
+          <AboutCredentials />
           <ConsultLink className={cta}>
             Book a free consult with me
             <ArrowRight className="w-4 h-4" />
