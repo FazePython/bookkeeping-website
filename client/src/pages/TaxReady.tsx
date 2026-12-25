@@ -21,8 +21,8 @@ const steps = [
     body: "I categorize the transactions, reconcile the accounts, and get the year organized.",
   },
   {
-    title: "Tax-preparer-ready reports by Feb 15",
-    body: "You get clean year-end books you can hand to your tax preparer by February 15.",
+    title: "Tax-preparer-ready reports",
+    body: "You get clean year-end books you can hand to your tax preparer.",
   },
 ];
 
@@ -30,7 +30,7 @@ const needed = [
   "Bank and credit card statements for the period we're catching up",
   "Access to QuickBooks Online, if you already use it",
   "Notes or receipts for charges that aren't clear from the statement",
-  "Prompt replies, so the February 15 delivery stays realistic",
+  "Prompt replies, so catch-up can stay on track",
 ];
 
 export default function TaxReady() {
@@ -43,10 +43,10 @@ export default function TaxReady() {
         <div className="container max-w-3xl">
           <span className="section-rule" />
           <h1 className="font-display font-bold text-4xl sm:text-5xl text-navy leading-tight mb-5">
-            Catch-up and clean, tax-preparer-ready books by Feb 15.
+            Tax-Ready Cleanup
           </h1>
           <p className="font-body text-lg text-navy/70 leading-relaxed">
-            I'll catch up the months you're behind, reconcile your accounts, and hand you organized year-end books by February 15.
+            I'll catch up the months you're behind, reconcile your accounts, and hand you organized year-end books that are tax-preparer-ready.
           </p>
         </div>
       </section>
@@ -59,7 +59,7 @@ export default function TaxReady() {
               "$495 for the year-end package",
               "$95 for each month your books are behind",
               "50% upfront to reserve, with the balance due on delivery",
-              "Book early to make sure your books are ready by Feb 15.",
+              "Send records promptly so catch-up can start without delay.",
             ].map((item) => (
               <li
                 key={item}
@@ -70,7 +70,7 @@ export default function TaxReady() {
             ))}
           </ul>
           <p className="mt-4 font-body text-sm text-navy/70 italic leading-relaxed">
-            To hit the Feb 15 date, I need your statements and records promptly.
+            I need your statements and records promptly so I can get the books caught up and ready for your tax preparer.
           </p>
         </div>
       </section>

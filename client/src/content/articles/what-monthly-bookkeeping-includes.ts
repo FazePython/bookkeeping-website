@@ -35,7 +35,7 @@ Every SteadyBooks monthly plan includes:
 - Monthly financial reports
 - The year-end package at no extra cost
 
-That year-end package is the same cleanup and reporting work we offer as Tax-Ready by Feb 15 for clients who aren't on a monthly plan. Monthly clients get it included. You keep ownership of your QuickBooks Online file and logins.
+That year-end package is the same cleanup and reporting work we offer as Tax-Ready Cleanup for clients who aren't on a monthly plan. Monthly clients get it included. You keep ownership of your QuickBooks Online file and logins.
 
 ## The three plans: $195, $325 and $520
 
@@ -90,7 +90,7 @@ A quick way to size yourself:
 
 Not sure which bucket you fall into? That's what the free consult is for. We'll look at your accounts and recent statements and match you to a plan before you commit.
 
-If your books are already months behind, start with catch-up (or Tax-Ready by Feb 15), then move onto a monthly plan so the mess doesn't grow back. Our guide on [how to catch up on bookkeeping before tax time](/articles/catch-up-bookkeeping-before-tax-time/) covers that path, and the [year-end bookkeeping checklist](/articles/year-end-bookkeeping-checklist/) shows what a clean close looks like.
+If your books are already months behind, start with catch-up (or Tax-Ready Cleanup), then move onto a monthly plan so the mess doesn't grow back. Our guide on [how to catch up on bookkeeping before tax time](/articles/catch-up-bookkeeping-before-tax-time/) covers that path, and the [year-end bookkeeping checklist](/articles/year-end-bookkeeping-checklist/) shows what a clean close looks like.
 
 ## Add-ons and one-time work (briefly)
 

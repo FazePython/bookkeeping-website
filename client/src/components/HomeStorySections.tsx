@@ -32,7 +32,7 @@ const niches = [
   },
   {
     title: "Freelancers and solo owners",
-    body: "Catch-up and tax-ready books by Feb 15.",
+    body: "Catch-up and Tax-Ready Cleanup.",
   },
 ];
 
