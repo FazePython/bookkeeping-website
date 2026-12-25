@@ -38,19 +38,19 @@ export default function HowItWorks() {
           <article>
             <h2 className="font-display font-semibold text-2xl text-navy mb-3">2. Catch up, if you need it</h2>
             <p className="font-body text-base text-navy/75 leading-relaxed mb-3">
-              I'll catch up your books, reconcile your accounts, and hand you clean, tax-preparer-ready year-end reports by February 15.
+              I'll catch up your books, reconcile your accounts, and hand you clean, tax-preparer-ready year-end reports.
             </p>
             <ul className="space-y-2 font-body text-sm text-navy/75 leading-relaxed">
               <li>$495 for the year-end tax-ready package</li>
               <li>Plus $95 catch-up add-on for each month your books are behind</li>
               <li>50% upfront to reserve your spot, with the balance due on delivery</li>
-              <li>Book early to make sure your books are ready by Feb 15.</li>
+              <li>Send records promptly so catch-up can start without delay.</li>
               <li>Catch-up bookkeeping: $95 for each month behind</li>
               <li>Cleanup, for books that exist but are messy or wrong: $200 per month of records</li>
               <li>Catch-up and cleanup projects have a $500 minimum, with 50% upfront</li>
             </ul>
             <p className="mt-3 font-body text-sm text-navy/70 italic leading-relaxed">
-              To hit the Feb 15 date, I need your bank and credit card statements and records promptly. Tax filing is not included.
+              I need your bank and credit card statements and records promptly so I can get the books caught up. Tax filing is not included.
             </p>
           </article>
           <article>

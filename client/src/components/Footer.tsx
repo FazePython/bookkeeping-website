@@ -9,7 +9,7 @@ const pageLinks = [
   { label: "Services", href: "/services/" },
   { label: "Pricing", href: "/#pricing" },
   { label: "How It Works", href: "/how-it-works/" },
-  { label: "Tax-Ready", href: "/tax-ready/" },
+  { label: "Tax-Ready Cleanup", href: "/tax-ready/" },
   { label: "1099s", href: "/1099/" },
   { label: "Articles", href: "/articles/" },
   { label: "Client Portal", href: "/client-portal/" },

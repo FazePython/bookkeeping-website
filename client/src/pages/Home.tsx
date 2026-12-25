@@ -113,7 +113,7 @@ export default function Home() {
                 QuickBooks Certified ProAdvisor
               </p>
               <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-navy leading-tight mb-6">
-                Behind on your books? Get tax-ready by Feb 15.
+                Behind on your books? Get Tax-Ready Cleanup.
               </h1>
               <p className="font-body text-lg text-navy/70 leading-relaxed mb-8">
                 Bookkeeping for freelancers, new LLCs, and small businesses from a QuickBooks Certified ProAdvisor. Based in Dallas, TX — 100% remote, serving clients across the US. Get clarity about your numbers, confidence at tax time, and a lot less stress.
@@ -190,17 +190,17 @@ export default function Home() {
         <div className="container">
           <div className="max-w-3xl">
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-white leading-tight mb-4">
-              Months behind? Let's get you tax-ready by Feb 15.
+              Months behind? Let's start Tax-Ready Cleanup.
             </h2>
             <p className="font-body text-base text-white/75 leading-relaxed mb-8">
-              I'll catch up your books, reconcile your accounts, and hand you clean, tax-preparer-ready year-end reports by February 15.
+              I'll catch up your books, reconcile your accounts, and hand you clean, tax-preparer-ready year-end reports.
             </p>
             <ul className="space-y-3 mb-6">
               {[
                 "$495 for the year-end tax-ready package",
                 "Plus $95 catch-up add-on for each month your books are behind",
                 "50% upfront to reserve your spot, with the balance due on delivery",
-                "Book early to make sure your books are ready by Feb 15.",
+                "Send records promptly so catch-up can start without delay.",
               ].map((item) => (
                 <li key={item} className="bg-white/5 border border-white/10 rounded-xl px-4 py-3 font-body text-sm text-white/90">
                   {item}
@@ -208,7 +208,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="font-body text-sm text-white/70 italic leading-relaxed mb-8">
-              To hit the Feb 15 date, I need your bank and credit card statements and records promptly. Tax filing is not included.
+              I need your bank and credit card statements and records promptly so I can get the books caught up. Tax filing is not included.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <Link href="/tax-ready/" className={lightCta}>

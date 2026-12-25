@@ -14,7 +14,7 @@ export const HOME_TITLE =
   "SteadyBooks | QuickBooks Certified ProAdvisor | 100% Remote, Serving Clients Across the US";
 
 export const HOME_DESCRIPTION =
-  "Based in Dallas, TX. 100% remote, serving clients across the US. Bookkeeping for freelancers, new LLCs, and small businesses. Catch-up, cleanup, and monthly books. Get tax-ready by Feb 15. Free consult.";
+  "Based in Dallas, TX. 100% remote, serving clients across the US. Bookkeeping for freelancers, new LLCs, and small businesses. Catch-up, cleanup, and monthly books. Get Tax-Ready Cleanup. Free consult.";
 
 export type RouteSeo = {
   path: string;
@@ -66,9 +66,9 @@ export const ROUTE_SEO: RouteSeo[] = [
   },
   {
     path: "/tax-ready",
-    title: "Tax-Ready Books by Feb 15 | SteadyBooks",
+    title: "Tax-Ready Cleanup | SteadyBooks",
     description:
-      "Catch-up bookkeeping and clean, tax-preparer-ready year-end books by February 15. $495 for the year-end package, plus $95 for each month behind. Book a free consult.",
+      "Catch-up bookkeeping and clean, tax-preparer-ready year-end books. $495 for the year-end package, plus $95 for each month behind. Book a free consult.",
   },
   {
     path: "/1099",
