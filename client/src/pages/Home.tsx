@@ -358,7 +358,7 @@ export default function Home() {
         <div className="container max-w-3xl">
           <span className="section-rule" />
           <h2 className="font-display font-bold text-3xl sm:text-4xl text-navy leading-tight mb-5">
-            Hi,
+            Hi, I'm Faizan.
           </h2>
           <p className="font-body text-base text-navy/75 leading-relaxed mb-4">
             I started SteadyBooks in October 2026 to help small business owners feel in control of their numbers.
