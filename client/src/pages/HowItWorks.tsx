@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import ConsultLink from "@/components/ConsultLink";
+import QuoteCallout from "@/components/QuoteCallout";
 import { ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/how-it-works")!;
@@ -41,14 +42,15 @@ export default function HowItWorks() {
               I'll catch up your books, reconcile your accounts, and hand you clean, tax-preparer-ready year-end reports.
             </p>
             <ul className="space-y-2 font-body text-sm text-navy/75 leading-relaxed">
-              <li>$495 for the year-end tax-ready package</li>
-              <li>Plus $95 catch-up add-on for each month your books are behind</li>
-              <li>50% upfront to reserve your spot, with the balance due on delivery</li>
+              <li>Catch up the months your books are behind</li>
+              <li>Reconcile your accounts and organize the year</li>
               <li>Send records promptly so catch-up can start without delay.</li>
-              <li>Catch-up bookkeeping: $95 for each month behind</li>
-              <li>Cleanup, for books that exist but are messy or wrong: $200 per month of records</li>
-              <li>Catch-up and cleanup projects have a $500 minimum, with 50% upfront</li>
+              <li>Catch-up bookkeeping for months that are behind</li>
+              <li>Cleanup, for books that exist but are messy or wrong</li>
             </ul>
+            <div className="mt-4">
+              <QuoteCallout />
+            </div>
             <p className="mt-3 font-body text-sm text-navy/70 italic leading-relaxed">
               I need your bank and credit card statements and records promptly so I can get the books caught up. Tax filing is not included.
             </p>
@@ -56,7 +58,7 @@ export default function HowItWorks() {
           <article>
             <h2 className="font-display font-semibold text-2xl text-navy mb-3">3. Stay current each month</h2>
             <p className="font-body text-base text-navy/75 leading-relaxed">
-              Every plan includes transaction categorization, bank and credit card reconciliation, and monthly financial reports. Monthly clients also get the year-end package at no extra cost. Starter is $195/month, Growth is $325/month, and Plus is $520/month.
+              Every plan includes transaction categorization, bank and credit card reconciliation, and monthly financial reports. Monthly clients also get the year-end package at no extra cost. Starter, Growth, and Plus are sized by transactions and accounts.
             </p>
           </article>
           <p className="font-body text-sm text-navy/80 italic">

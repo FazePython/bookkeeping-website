@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import ConsultLink from "@/components/ConsultLink";
+import QuoteCallout from "@/components/QuoteCallout";
 import { ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/1099")!;
@@ -82,8 +83,11 @@ export default function Form1099() {
           <article>
             <h2 className="font-display font-semibold text-2xl text-navy mb-3">How SteadyBooks helps</h2>
             <p className="font-body text-base text-navy/75 leading-relaxed mb-3">
-              I prepare 1099-NEC forms from your bookkeeping records. 1099 preparation is $75 plus $15 per form. If you pay employees, payroll support is separate from 1099 preparation.
+              I prepare 1099-NEC forms from your bookkeeping records. If you pay employees, payroll support is separate from 1099 preparation.
             </p>
+            <div className="mb-4">
+              <QuoteCallout />
+            </div>
             <p className="font-body text-sm text-navy/80 italic leading-relaxed">
               SteadyBooks provides bookkeeping only. Tax filing and tax advice are not included. I do not decide what you owe or file your tax return.
             </p>

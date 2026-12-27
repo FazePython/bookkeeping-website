@@ -15,6 +15,7 @@ import Contact from "./pages/Contact";
 import ClientPortal from "./pages/ClientPortal";
 import Privacy from "./pages/Privacy";
 import TaxReady from "./pages/TaxReady";
+import Pricing from "./pages/Pricing";
 import Form1099 from "./pages/Form1099";
 import Articles from "./pages/Articles";
 import Article from "./pages/Article";
@@ -56,6 +57,7 @@ function AppRoutes() {
       <Route path="/contact" component={Contact} />
       <Route path="/client-portal" component={ClientPortal} />
       <Route path="/privacy" component={Privacy} />
+      <Route path="/pricing" component={Pricing} />
       <Route path="/tax-ready" component={TaxReady} />
       <Route path="/1099" component={Form1099} />
       <Route path="/articles" component={Articles} />

@@ -72,7 +72,7 @@ export default function Services() {
               <ArrowRight className="w-4 h-4" />
             </ConsultLink>
             <a
-              href="/#pricing"
+              href="/pricing/"
               className="inline-flex items-center justify-center gap-2 font-body font-semibold text-sm border-2 border-navy text-navy px-7 py-4 rounded-lg hover:bg-stone transition-all"
             >
               See pricing

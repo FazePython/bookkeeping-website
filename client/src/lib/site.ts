@@ -41,6 +41,12 @@ export const ROUTE_SEO: RouteSeo[] = [
       "Monthly bookkeeping, catch-up and cleanup, financial reports, QuickBooks Online setup, tax-preparer-ready books, and payroll support. Tax filing is not included.",
   },
   {
+    path: "/pricing",
+    title: "Plans & Quotes | SteadyBooks",
+    description:
+      "Starter, Growth, and Plus monthly bookkeeping plans. Get a written quote with a delivery date after a free 30-minute call.",
+  },
+  {
     path: "/how-it-works",
     title: "How Bookkeeping with SteadyBooks Works",
     description:
@@ -68,7 +74,7 @@ export const ROUTE_SEO: RouteSeo[] = [
     path: "/tax-ready",
     title: "Tax-Ready Cleanup | SteadyBooks",
     description:
-      "Catch-up bookkeeping and clean, tax-preparer-ready year-end books. $495 for the year-end package, plus $95 for each month behind. Book a free consult.",
+      "Catch-up bookkeeping and clean, tax-preparer-ready year-end books. Get a written quote with a delivery date after a free 30-minute call.",
   },
   {
     path: "/1099",
