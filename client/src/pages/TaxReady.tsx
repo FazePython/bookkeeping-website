@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import CalendlyEmbed from "@/components/CalendlyEmbed";
+import QuoteCallout from "@/components/QuoteCallout";
 import { ROUTE_SEO } from "@/lib/site";
 
 const seo = ROUTE_SEO.find((route) => route.path === "/tax-ready")!;
@@ -53,12 +54,12 @@ export default function TaxReady() {
 
       <section className="py-16 lg:py-20">
         <div className="container max-w-3xl">
-          <h2 className="font-display font-semibold text-2xl text-navy mb-4">The offer</h2>
+          <h2 className="font-display font-semibold text-2xl text-navy mb-4">What's included</h2>
           <ul className="space-y-3">
             {[
-              "$495 for the year-end package",
-              "$95 for each month your books are behind",
-              "50% upfront to reserve, with the balance due on delivery",
+              "Catch up the months your books are behind",
+              "Reconcile bank and credit card accounts",
+              "Organized year-end books that are tax-preparer-ready",
               "Send records promptly so catch-up can start without delay.",
             ].map((item) => (
               <li
@@ -72,6 +73,9 @@ export default function TaxReady() {
           <p className="mt-4 font-body text-sm text-navy/70 italic leading-relaxed">
             I need your statements and records promptly so I can get the books caught up and ready for your tax preparer.
           </p>
+          <div className="mt-8">
+            <QuoteCallout />
+          </div>
         </div>
       </section>
 
