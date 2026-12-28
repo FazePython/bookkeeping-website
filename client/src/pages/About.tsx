@@ -20,7 +20,7 @@ export default function About() {
         <div className="container max-w-3xl">
           <span className="section-rule" />
           <h1 className="font-display font-bold text-4xl sm:text-5xl text-navy leading-tight">
-            Hi,
+            Hi, I'm Faizan.
           </h1>
         </div>
       </section>
